@@ -1,0 +1,14 @@
+# Local machine-specific config
+app/config.json
+
+# Windows special file accidentally created
+nul
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test/temporary artifacts
+*.log

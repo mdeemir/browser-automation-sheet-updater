@@ -1,0 +1,19 @@
+{
+  "accounts": [
+    {
+      "name": "Account 1",
+      "vps_name": "vps-1",
+      "chrome_profile": "Profile 1",
+      "sellerboard": {
+        "inventory_url": "https://app.sellerboard.com/en/inventory",
+        "table_url": "https://app.sellerboard.com/en/dashboard?viewType=table&market%5B%5D=Amazon.ca&tablePeriod%5Bstart%5D=1672531200&tablePeriod%5Bend%5D=1705017599&tablePeriod%5Bforecast%5D=false&tableSorting%5Bfield%5D=units&tableSorting%5Bdirection%5D=desc",
+        "trends_url": "https://app.sellerboard.com/en/dashboard/?viewType=trends&market%5B%5D=Amazon.ca&trendsParameter=units&trendsSorting%5BperiodStart%5D=1672617600&trendsSorting%5BperiodEnd%5D=1673222399&trendsSorting%5Bfield%5D=value&trendsSorting%5Bdirection%5D=desc&periodsChartRange=Last_30_days_by_day"
+      },
+      "sheets": {
+        "inventory": { "spreadsheet_id": "SPREADSHEET_ID", "gid": "1016002027" },
+        "table": { "spreadsheet_id": "SPREADSHEET_ID", "gid": "2031709098" },
+        "trends": { "spreadsheet_id": "SPREADSHEET_ID", "gid": "1946491004" }
+      }
+    }
+  ]
+}
